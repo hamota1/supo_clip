@@ -1,0 +1,5 @@
+ALTER TABLE tasks
+ADD COLUMN IF NOT EXISTS caption_review_json TEXT;
+
+ALTER TABLE tasks
+ADD COLUMN IF NOT EXISTS caption_review_updated_at TIMESTAMP WITH TIME ZONE;
